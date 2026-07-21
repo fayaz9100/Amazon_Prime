@@ -210,7 +210,7 @@ Amazon_Prime_EDA/
 Clone the repository:
 
 ```bash
-git clone https://github.com/fayaz9100/Amazon_Prime_EDA.git
+https://github.com/fayaz9100/Amazon_Prime.git
 ```
 
 Move into the project folder:
